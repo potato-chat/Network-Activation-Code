@@ -1,11 +1,9 @@
 # Network Activation Code
-* JyqWruyop-kE_OT_TQ
-* QCxTH-yop-s55vL-TQ
-* pW2cUOyop-s5cjX-TQ
-* rI432-yop0KJQd7_TQ
-* PTP1F-yop8e7szz_TQ
-* FJ2Q7Oyop6_-Wt_-TQ
-* 4EJSd-yop6_-Tvf_TQ
-* D81gAuyop6_-Tvf_TQ
-* qjKxguyop6gjFhz_TQ
-* QEv09eyop6gjJQX_TQ
+* e6VkUuyop-kE0PT-TQ
+* zjCHbuyop-s53ev_TQ
+* SOpBzuyop0KJryz_TQ
+* lkP55uyop-fdvwj_TQ
+* mVLNFuyop-fdkjD-TQ
+* C1-sSeyop9AjAcf_TQ
+* L5JKPuyop6_-Tvf_TQ
+* IRGhbuyop4evlzb-TQ
